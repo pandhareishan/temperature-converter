@@ -1,0 +1,28 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  background: #f5f6f8;
+  padding: 60px 0;
+}
+
+.container {
+  width: 760px;
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 34px 40px 40px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.08);
+}
+
+.title {
+  text-align: center;
+  margin: 0 0 18px;
+  font-size: 34px;
+  font-weight: 800;
+}
+
+.divider {
+  margin: 28px 0;
+  border: none;
+  border-top: 2px solid #e6e6e6;
+}

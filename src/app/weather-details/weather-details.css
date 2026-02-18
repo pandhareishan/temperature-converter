@@ -1,0 +1,27 @@
+.weather-wrap { margin-top: 18px; }
+.row { display: flex; gap: 12px; align-items: center; justify-content: center; }
+
+.suggestions {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+.suggestion {
+  border: 1px solid #ddd;
+  background: white;
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.card {
+  margin: 18px auto 0;
+  padding: 16px;
+  width: min(520px, 90%);
+  border: 1px solid #eee;
+  border-radius: 12px;
+  background: white;
+}

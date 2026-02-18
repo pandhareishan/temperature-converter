@@ -1,0 +1,36 @@
+<section class="weather-wrap">
+  <div class="row">
+    <label>Enter City:</label>
+    <input
+      type="text"
+      data-test-id="app-input"
+      [value]="query"
+      (input)="onInput($any($event.target).value)"
+      placeholder="Seattle"
+    />
+  </div>
+
+  <!-- optional suggestions (helps usability) -->
+  <div class="suggestions" *ngIf="suggestions.length && query.trim()">
+    <button
+      type="button"
+      class="suggestion"
+      *ngFor="let s of suggestions"
+      (click)="pickCity(s.name)"
+    >
+      {{ s.name }}
+    </button>
+  </div>
+
+  <!-- show ONLY when there is a match -->
+  <div *ngIf="selected" data-test-id="weather-details" class="card">
+    <span data-test-id="output-temperature">{{ selected.temperature }}</span>
+    <div data-test-id="output-wind">Wind: {{ selected.wind }}</div>
+    <div data-test-id="output-humidity">Humidity: {{ selected.humidity }}</div>
+  </div>
+
+  <!-- show ONLY when user typed and no match -->
+  <div *ngIf="showNoResults && query.trim()" data-test-id="no-results">
+    No Results Found
+  </div>
+</section>

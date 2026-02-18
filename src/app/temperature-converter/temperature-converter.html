@@ -1,0 +1,23 @@
+<div class="converter">
+  <div class="row">
+    <label for="celsius">Celsius:</label>
+    <input
+      id="celsius"
+      type="number"
+      data-test-id="celsius-input"
+      [value]="celsius"
+      (input)="onCelsiusInput($any($event.target).value)"
+    />
+  </div>
+
+  <div class="row">
+    <label for="fahrenheit">Fahrenheit:</label>
+    <input
+      id="fahrenheit"
+      type="number"
+      data-test-id="fahrenheit-input"
+      [value]="fahrenheit"
+      (input)="onFahrenheitInput($any($event.target).value)"
+    />
+  </div>
+</div>
